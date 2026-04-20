@@ -1,0 +1,21 @@
+{
+  "name": "stock_query",
+  "version": "1.0.0",
+  "description": "查询全球股票实时价格",
+  "functions": [
+    {
+      "name": "get_stock_price",
+      "description": "获取指定股票代码的最新价格",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "symbol": {
+            "type": "string",
+            "description": "股票代码，如 AAPL, 600519.SH"
+          }
+        },
+        "required": ["symbol"]
+      }
+    }
+  ]
+}
